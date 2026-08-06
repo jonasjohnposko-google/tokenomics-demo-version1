@@ -1,0 +1,78 @@
+{
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "updated": "2026-07-21",
+  "note": "Standard / global on-demand rates. Re-verify at provider pricing pages the morning of the summit.",
+  "sources": {
+    "google": "https://ai.google.dev/gemini-api/docs/pricing",
+    "anthropic": "Claude API reference (claude-opus-4-8, claude-sonnet-4-6)",
+    "openai": "https://developers.openai.com/api/docs/pricing"
+  },
+  "models": [
+    {
+      "id": "gemini-3.5-flash",
+      "label": "Gemini 3.5 Flash",
+      "vendor": "Google",
+      "tier": "flash",
+      "input": 1.50,
+      "output": 9.00,
+      "cachedInput": 0.15,
+      "cacheModel": "storage",
+      "context": "1M",
+      "accent": "#34A853"
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "label": "Gemini 3.1 Pro (preview)",
+      "vendor": "Google",
+      "tier": "pro",
+      "input": 2.00,
+      "output": 12.00,
+      "cachedInput": 0.20,
+      "longContext": { "threshold": 200000, "input": 4.00, "output": 18.00, "cachedInput": 0.40 },
+      "cacheModel": "storage",
+      "context": "1M",
+      "accent": "#4285F4"
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "label": "Claude Sonnet 4.6",
+      "vendor": "Anthropic",
+      "tier": "mid",
+      "input": 3.00,
+      "output": 15.00,
+      "cachedInput": 0.30,
+      "cacheWrite5m": 3.75,
+      "cacheWrite1h": 6.00,
+      "cacheModel": "write-premium",
+      "context": "1M",
+      "accent": "#D9A066"
+    },
+    {
+      "id": "claude-opus-4-8",
+      "label": "Claude Opus 4.8",
+      "vendor": "Anthropic",
+      "tier": "frontier",
+      "input": 5.00,
+      "output": 25.00,
+      "cachedInput": 0.50,
+      "cacheWrite5m": 6.25,
+      "cacheWrite1h": 10.00,
+      "cacheModel": "write-premium",
+      "context": "1M",
+      "accent": "#D97757"
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "label": "GPT-5.6 Sol",
+      "vendor": "OpenAI",
+      "tier": "frontier",
+      "input": 5.00,
+      "output": 30.00,
+      "cachedInput": 0.50,
+      "cacheModel": "auto",
+      "context": "1.05M",
+      "accent": "#5B8DEF"
+    }
+  ]
+}

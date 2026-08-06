@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "WebSearch",
+      "WebFetch(domain:benchlm.ai)",
+      "WebFetch(domain:www.aipricing.guru)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npx esbuild *)",
+      "Bash(node /tmp/verify.mjs)",
+      "Read(//tmp/**)",
+      "Bash(pkill -f \"vite\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(gcloud --version)",
+      "Bash(gcloud auth *)",
+      "Bash(gcloud config *)",
+      "Bash(chmod +x deploy.sh)",
+      "Bash(zip -rq tokenomics-demo.zip . -x 'node_modules/*' -x 'dist/*' -x '.git/*' -x 'tokenomics-demo.zip')",
+      "Bash(unzip -l tokenomics-demo.zip)",
+      "Bash(zip -rq tokenomics-demo.zip . -x 'node_modules/*' -x 'dist/*' -x '.git/*' -x '*.DS_Store' -x 'tokenomics-demo.zip' -x 'scripts/*')"
+    ]
+  }
+}
